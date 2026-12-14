@@ -1,15 +1,12 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // Particles
   const container = document.getElementById('particles');
   if (container) {
     for (let i = 0; i < 80; i++) {
       const p = document.createElement('span');
-      p.className = 'particle';
       const size = Math.random() * 3 + 1;
       p.style.cssText = `
         position: absolute;
-        width: ${size}px;
-        height: ${size}px;
+        width: ${size}px; height: ${size}px;
         background: rgba(196, 181, 253, ${Math.random() * 0.5 + 0.15});
         border-radius: 50%;
         left: ${Math.random() * 100}%;
@@ -21,19 +18,15 @@ document.addEventListener('DOMContentLoaded', () => {
       container.appendChild(p);
     }
   }
-
   const style = document.createElement('style');
-  style.textContent = `
-    @keyframes particleFloat {
-      0% { transform: translateY(0) translateX(0); opacity: 0; }
-      10% { opacity: 1; }
-      90% { opacity: 1; }
-      100% { transform: translateY(-110vh) translateX(${Math.random() > 0.5 ? 40 : -40}px); opacity: 0; }
-    }
-  `;
+  style.textContent = `@keyframes particleFloat {
+    0% { transform: translateY(0) translateX(0); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(-110vh) translateX(${Math.random() > 0.5 ? 40 : -40}px); opacity: 0; }
+  }`;
   document.head.appendChild(style);
 
-  // Nav scroll
   const nav = document.querySelector('.nav');
   if (nav && !nav.classList.contains('scrolled')) {
     window.addEventListener('scroll', () => {
@@ -42,7 +35,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Reveal on scroll
   const reveals = document.querySelectorAll('.section, .card, .magic-card, .char-card, .page-card, .gallery-grid figure, .ability');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
