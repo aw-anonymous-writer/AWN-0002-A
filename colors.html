@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>七彩と無彩 | 無色の魔術師</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site-bg" style="background-image: url('images/site_background.jpg');"></div>
+  <div class="mana-particles" id="particles"></div>
+  <div class="geometric-overlay"></div>
+  <nav class="nav scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">無色の魔術師</a>
+      <div class="nav-links">
+        <a href="index.html">物語</a>
+        <a href="world.html">世界</a>
+        <a href="colors.html">七彩と無彩</a>
+        <a href="magic.html">魔術</a>
+        <a href="characters.html">人物</a>
+        <a href="experience.html">魔法体験</a>
+      </div>
+      <a href="https://kakuyomu.jp/works/11054822668689795881" target="_blank" class="nav-cta">読む</a>
+    </div>
+  </nav>
+  <header class="page-header" style="background-image: url('images/prism_colorless.jpg');">
+    <div class="page-header-content">
+      <h1>七つの色と、一つの無彩</h1>
+      <p>人間の価値を決める属性適性と、それを持たない特異体質</p>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container">
+      <div class="color-prism">
+        <img src="images/prism_colorless.jpg" alt="極彩のマナと無彩の核" class="prism-img">
+        <div class="color-list">
+          <div class="color-item" style="--c: #e74c3c;"><span>赤</span>炎・熱　破壊と情熱</div>
+          <div class="color-item" style="--c: #3498db;"><span>青</span>水・氷　流動と静止</div>
+          <div class="color-item" style="--c: #2ecc71;"><span>緑</span>風　自由と生命</div>
+          <div class="color-item" style="--c: #8d6e63;"><span>茶</span>土・鉱物　堅固と生成</div>
+          <div class="color-item" style="--c: #f1c40f;"><span>黄</span>雷　瞬発と電撃</div>
+          <div class="color-item" style="--c: #ecf0f1;"><span>白</span>光・治癒　浄化と再生</div>
+          <div class="color-item" style="--c: #2c3e50;"><span>黒</span>闇・精神　隠蔽と支配</div>
+          <div class="color-item colorless"><span>無彩</span>純粋な魔力そのもの　変換不能の白紙</div>
+        </div>
+      </div>
+      <div class="note-block">
+        <p>属性は「適性」であり、絶対の縛りではない。だがアルバだけは、どの色へも魔力を変換できない特異体質を持つ。世間はこれを「無能」と笑う。しかし前世の知識を持つ彼は気づいていた。</p>
+        <blockquote>色がないなら、白紙だからこそクセなく何でも描けるはずだ。</blockquote>
+        <p>属性変換の結び目を持たない無彩の魔力は、他者の術式を解体し、純粋な自然マナへと還元することができる。また、幾何学的な構造を自在に構築し、防御や探知、圧壊といった現象を引き起こすことも可能だ。</p>
+      </div>
+      <div class="interactive-colors">
+        <h3>色を触れてみる</h3>
+        <p>各色の魔力に触れて、その性質を感じてみてください。</p>
+        <div class="color-orbs">
+          <div class="orb red" data-color="red">赤</div>
+          <div class="orb blue" data-color="blue">青</div>
+          <div class="orb green" data-color="green">緑</div>
+          <div class="orb brown" data-color="brown">茶</div>
+          <div class="orb yellow" data-color="yellow">黄</div>
+          <div class="orb white" data-color="white">白</div>
+          <div class="orb black" data-color="black">黒</div>
+          <div class="orb colorless" data-color="colorless">無彩</div>
+        </div>
+        <div id="color-feedback" class="feedback"></div>
+      </div>
+    </div>
+  </section>
+  <footer><p><a href="index.html">← 物語へ戻る</a>　|　AWN-0002-A　無色の魔術師</p></footer>
+  <script src="js/main.js"></script>
+  <script src="js/colors.js"></script>
+</body>
+</html>
