@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>魔法体験 | 無色の魔術師</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site-bg" style="background-image: url('images/site_background.jpg');"></div>
+  <div class="mana-particles" id="particles"></div>
+  <div class="geometric-overlay"></div>
+  <nav class="nav scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">無色の魔術師</a>
+      <div class="nav-links">
+        <a href="index.html">物語</a>
+        <a href="world.html">世界</a>
+        <a href="colors.html">七彩と無彩</a>
+        <a href="magic.html">魔術</a>
+        <a href="characters.html">人物</a>
+        <a href="experience.html">魔法体験</a>
+      </div>
+      <a href="https://kakuyomu.jp/works/11054822668689795881" target="_blank" class="nav-cta">読む</a>
+    </div>
+  </nav>
+  <header class="page-header" style="background-image: url('images/grand_magic_disassembly.jpg');">
+    <div class="page-header-content">
+      <h1>無彩の魔力を体験する</h1>
+      <p>色を解体し、純粋な理を守れ</p>
+    </div>
+  </header>
+  <section class="section experience">
+    <div class="container">
+      <p class="lead">中心の無彩の核に迫る色づいた魔力を、クリックで分解せよ。核が破壊される前にできるだけ多くを霧散させろ。</p>
+      <div class="game-ui">
+        <div class="score-display">分解数: <span id="score">0</span></div>
+        <div class="life-display">核の耐久: <span id="life">100</span></div>
+        <button id="start-btn" class="btn primary">はじめる</button>
+      </div>
+      <div class="experience-canvas" id="experience-area">
+        <canvas id="magic-canvas"></canvas>
+        <div class="canvas-hint" id="canvas-hint">「はじめる」を押して魔力を操る</div>
+      </div>
+      <div class="spell-description">
+        <h3>分解の理</h3>
+        <p>色づいた魔力の結び目をクリックでほどき、無害な自然マナへと霧散させる。核を守れ。</p>
+      </div>
+      <div class="author-note">
+        <img src="images/grimoire_desk.jpg" alt="術式構築ノート" class="small-img">
+        <div>
+          <h3>秘密の術式構築</h3>
+          <p>雨の窓辺で、前世の知識と転生後の経験をノートに綴る。すべてのオリジナル魔術は、こうして静かに構築されていく。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer><p><a href="index.html">← 物語へ戻る</a>　|　AWN-0002-A　無色の魔術師</p></footer>
+  <script src="js/main.js"></script>
+  <script src="js/experience.js"></script>
+</body>
+</html>
