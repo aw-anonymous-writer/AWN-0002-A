@@ -28,26 +28,28 @@
   </nav>
   <header class="page-header" style="background-image: url('images/grand_magic_disassembly.jpg');">
     <div class="page-header-content">
-      <h1>無彩の魔力を体験する</h1>
-      <p>色を解体し、純粋な理を守れ</p>
+      <h1>分解の理を体験する</h1>
+      <p>七彩のマナを無彩へと解体し、核を守れ</p>
     </div>
   </header>
   <section class="section experience">
     <div class="container">
-      <p class="lead">中心の無彩の核に迫る色づいた魔力を、クリックで分解せよ。<br>連続で分解するとコンボが入り、得点が上昇する。核が破壊される前にできるだけ多くを霧散させろ。</p>
+      <p class="lead">色づいた魔力の結び目をクリックでほどき、純粋な無彩のマナへと霧散させよ。<br>複雑な構造のものは二度ほどく必要がある。分解を重ねるとヘキサ・シールドが使えるようになる。</p>
       <div class="game-ui">
-        <div class="score-display">分解数: <span id="score">0</span></div>
-        <div class="combo-display">コンボ: <span id="combo">0</span></div>
-        <div class="life-display">核の耐久: <span id="life">100</span></div>
+        <div class="score-display">分解: <span id="score">0</span></div>
+        <div class="combo-display">連続: <span id="combo">0</span></div>
+        <div class="life-display">核: <span id="life">120</span></div>
+        <div class="shield-display">シールド: <span id="shield">1</span></div>
         <button id="start-btn" class="btn primary">はじめる</button>
+        <button id="shield-btn" class="btn ghost" disabled>ヘキサ・シールド</button>
       </div>
       <div class="experience-canvas" id="experience-area">
         <canvas id="magic-canvas"></canvas>
-        <div class="canvas-hint" id="canvas-hint">「はじめる」を押して魔力を操る</div>
+        <div class="canvas-hint" id="canvas-hint">「はじめる」を押して術式を開始する</div>
       </div>
       <div class="spell-description">
-        <h3>分解の理</h3>
-        <p>色づいた魔力の結び目をクリックでほどき、無害な自然マナへと霧散させる。<br>硬い魔力は複数回のクリックが必要。連続分解でコンボが伸びる。</p>
+        <h3>無彩の分解術式</h3>
+        <p>色を持たない魔力は、他の属性を縛る「結び目」をほどくことができる。<br>ヘキサ・シールドは幾何学的な障壁を展開し、迫る魔力をまとめて解体する。核を守ることが、純粋な理を保つことだ。</p>
       </div>
       <div class="author-note">
         <img src="images/grimoire_desk.jpg" alt="術式構築ノート" class="small-img">
