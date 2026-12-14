@@ -166,9 +166,9 @@ body {
 .cta p { color: var(--muted); margin-bottom: 28px; }
 .cta .btn + .btn { margin-left: 12px; }
 .experience .lead { text-align: center; font-size: 1.05rem; color: var(--silver); margin-bottom: 32px; }
-.game-ui { display: flex; justify-content: center; align-items: center; gap: 24px; margin-bottom: 16px; flex-wrap: wrap; }
-.score-display, .life-display { font-family: 'Shippori Mincho', serif; color: var(--soft-amethyst); font-size: 1.1rem; }
-.experience-canvas { position: relative; width: 100%; height: 520px; background: rgba(0,0,0,0.45); border: 1px solid rgba(167,139,250,0.25); border-radius: 16px; overflow: hidden; margin-bottom: 24px; }
+.game-ui { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 20px; flex-wrap: wrap; }
+.score-display, .life-display, .combo-display { font-family: 'Shippori Mincho', serif; color: var(--soft-amethyst); font-size: 1.1rem; font-weight: 600; }
+.experience-canvas { position: relative; width: 100%; height: 540px; background: rgba(0,0,0,0.5); border: 1px solid rgba(167,139,250,0.3); border-radius: 16px; overflow: hidden; margin-bottom: 24px; box-shadow: 0 0 40px rgba(167,139,250,0.08); }
 #magic-canvas { width: 100%; height: 100%; display: block; cursor: crosshair; }
 .canvas-hint { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: var(--muted); font-size: 0.9rem; pointer-events: none; transition: opacity 0.3s; }
 .spell-description { text-align: center; max-width: 640px; margin: 0 auto 40px; }
@@ -196,6 +196,6 @@ footer p + p { margin-top: 8px; }
   .section { padding: 72px 0; }
   .hero-actions { flex-direction: column; align-items: center; }
   .nav-inner { padding: 0 16px; }
-  .experience-canvas { height: 380px; }
+  .experience-canvas { height: 400px; }
   .cta .btn + .btn { margin-left: 0; margin-top: 12px; display: block; }
 }
